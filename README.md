@@ -3,8 +3,8 @@
 FerroCurves is a KiCad hardware project for an STM32F030-based eight-channel interface board. The design combines an STM32F030C8T6 controller, RS-485 communication, protected power-down circuitry, and eight channel input/output sections.
 
 <p align="center">
-  <video src="./assets/FerroCurves-demo.mp4" width="640" controls muted loop poster="./assets/FerroCurves-demo-poster.png">
-    <a href="./assets/FerroCurves-demo.mp4">Watch the FerroCurves project overview</a>
+  <video src="./FerroCurves-demo.mp4" width="640" controls muted loop poster="./assets/FerroCurves-video-poster.jpg">
+    <a href="./FerroCurves-demo.mp4">Watch the FerroCurves project overview</a>
   </video>
 </p>
 
@@ -28,6 +28,7 @@ FerroCurves is a KiCad hardware project for an STM32F030-based eight-channel int
 | `power_down.kicad_sch` | Power-down and protection sheet |
 | `GBR/` | Gerber, Excellon drill, and fabrication job files |
 | `FerroCurves.zip` | Exported project archive |
+| `FerroCurves-demo.mp4` | Project demonstration video |
 | `assets/` | README preview media |
 
 ## Open the project
@@ -66,6 +67,7 @@ FerroCurves/
 ├── 8_channel.kicad_sch
 ├── power_down.kicad_sch
 ├── FerroCurves.zip
+├── FerroCurves-demo.mp4
 ├── GBR/
 └── assets/
 ```
