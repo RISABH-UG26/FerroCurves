@@ -80,4 +80,4 @@ Contributions are welcome. Please open an issue for proposed changes and include
 
 ## License
 
-No license has been added yet. Add a repository license before defining whether the design may be reused or redistributed.
+This project is licensed under the [MIT License](LICENSE).
