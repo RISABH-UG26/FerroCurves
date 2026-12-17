@@ -39,7 +39,7 @@ FerroCurves is a KiCad hardware project for an STM32F030-based eight-channel int
 4. Use the schematic and PCB editors to inspect or modify the design.
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/RISABH-UG26/FerroCurves.git
 cd FerroCurves
 ```
 
